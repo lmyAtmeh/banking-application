@@ -1,0 +1,3 @@
+bankName,bankCode,holderName,type,balance
+Test Bank,TB01,Ahmad,SAVINGS,500.0
+Test Bank,TB01,Sara,CHECKING,300.0

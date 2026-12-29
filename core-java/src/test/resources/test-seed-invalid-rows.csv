@@ -1,0 +1,5 @@
+bankName,bankCode,holderName,type,balance
+Test Bank,TB01,Ahmad,SAVINGS
+Test Bank,TB01,Sara,GOLD,300.0
+Test Bank,TB01,Omar,SAVINGS,notanumber
+Test Bank,TB01,Lina,SAVINGS,-50.0

@@ -1,0 +1,7 @@
+bankName,bankCode,holderName,type,balance
+Bank of Jordan,B001,Rami ,SAVINGS,1800.0
+Bank of Jordan,B001,Dana,CHECKING,650.0
+Arab Bank,B002,Fadi ,SAVINGS,4200.0
+Housing Bank for Trade and Finance,B003,Yara ,CHECKING,975.5
+Jordan Ahli Bank,B004,Sami ,SAVINGS,2200.0
+Cairo Amman Bank,B005,Nadia,CHECKING,410.0

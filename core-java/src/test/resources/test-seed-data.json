@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Test Bank One",
+    "bankCode": "TB01",
+    "accounts": [
+      { "holderName": "Ahmad", "type": "SAVINGS", "balance": 500.0 },
+      { "holderName": "Layla", "type": "CHECKING", "balance": 200.0 }
+    ]
+  },
+  {
+    "name": "Test Bank Two",
+    "bankCode": "TB02",
+    "accounts": []
+  }
+]

@@ -1,0 +1,195 @@
+[
+  {
+    "name": "Bank of Jordan",
+    "bankCode": "B001",
+    "accounts": [
+      {
+        "holderName": "Ahmad ",
+        "type": "SAVINGS",
+        "balance": 2500.0
+      },
+      {
+        "holderName": "Layla ",
+        "type": "CHECKING",
+        "balance": 800.0
+      },
+      {
+        "holderName": "Mohammad ",
+        "type": "SAVINGS",
+        "balance": 15000.0
+      },
+      {
+        "holderName": "Sara ",
+        "type": "CHECKING",
+        "balance": 430.5
+      }
+    ]
+  },
+  {
+    "name": "Arab Bank",
+    "bankCode": "B002",
+    "accounts": [
+      {
+        "holderName": "Khaled ",
+        "type": "SAVINGS",
+        "balance": 9800.0
+      },
+      {
+        "holderName": "Rana ",
+        "type": "CHECKING",
+        "balance": 1250.0
+      },
+      {
+        "holderName": "Yousef ",
+        "type": "SAVINGS",
+        "balance": 300.0
+      }
+    ]
+  },
+  {
+    "name": "Housing Bank for Trade and Finance",
+    "bankCode": "B003",
+    "accounts": [
+      {
+        "holderName": "Muna ",
+        "type": "CHECKING",
+        "balance": 675.25
+      },
+      {
+        "holderName": "Omar ",
+        "type": "SAVINGS",
+        "balance": 4200.0
+      },
+      {
+        "holderName": "Heba ",
+        "type": "CHECKING",
+        "balance": 990.0
+      },
+      {
+        "holderName": "Ziad ",
+        "type": "SAVINGS",
+        "balance": 12750.0
+      },
+      {
+        "holderName": "Dima ",
+        "type": "CHECKING",
+        "balance": 150.0
+      }
+    ]
+  },
+  {
+    "name": "Jordan Ahli Bank",
+    "bankCode": "B004",
+    "accounts": [
+      {
+        "holderName": "Tareq ",
+        "type": "SAVINGS",
+        "balance": 3300.0
+      },
+      {
+        "holderName": "Nour ",
+        "type": "CHECKING",
+        "balance": 520.0
+      },
+      {
+        "holderName": "Eman ",
+        "type": "SAVINGS",
+        "balance": 7800.0
+      }
+    ]
+  },
+  {
+    "name": "Cairo Amman Bank",
+    "bankCode": "B005",
+    "accounts": [
+      {
+        "holderName": "Firas ",
+        "type": "CHECKING",
+        "balance": 2100.0
+      },
+      {
+        "holderName": "Rahaf ",
+        "type": "SAVINGS",
+        "balance": 6400.0
+      },
+      {
+        "holderName": "Bashar ",
+        "type": "CHECKING",
+        "balance": 340.0
+      },
+      {
+        "holderName": "Shatha ",
+        "type": "SAVINGS",
+        "balance": 900.0
+      }
+    ]
+  },
+  {
+    "name": "Arab Banking Corporation",
+    "bankCode": "B006",
+    "accounts": [
+      {
+        "holderName": "Muath ",
+        "type": "SAVINGS",
+        "balance": 5100.0
+      },
+      {
+        "holderName": "Lina ",
+        "type": "CHECKING",
+        "balance": 275.0
+      },
+      {
+        "holderName": "Hamza ",
+        "type": "SAVINGS",
+        "balance": 18900.0
+      }
+    ]
+  },
+  {
+    "name": "Arab Jordan Investment Bank",
+    "bankCode": "B007",
+    "accounts": [
+      {
+        "holderName": "Joud ",
+        "type": "CHECKING",
+        "balance": 1600.0
+      },
+      {
+        "holderName": "Karam ",
+        "type": "SAVINGS",
+        "balance": 8250.0
+      },
+      {
+        "holderName": "Raghad ",
+        "type": "CHECKING",
+        "balance": 410.0
+      },
+      {
+        "holderName": "Waseem ",
+        "type": "SAVINGS",
+        "balance": 3050.0
+      }
+    ]
+  },
+  {
+    "name": "Societe Generale Jordan",
+    "bankCode": "B008",
+    "accounts": [
+      {
+        "holderName": "Salma ",
+        "type": "SAVINGS",
+        "balance": 4700.0
+      },
+      {
+        "holderName": "Anas ",
+        "type": "CHECKING",
+        "balance": 890.0
+      },
+      {
+        "holderName": "Dana ",
+        "type": "SAVINGS",
+        "balance": 2200.0
+      }
+    ]
+  }
+]
